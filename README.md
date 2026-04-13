@@ -1,0 +1,2 @@
+# MahjongAnalyser
+Created with CodeSandbox
